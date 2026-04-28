@@ -1,0 +1,4 @@
+interface:
+  display_name: "Offers"
+  short_description: "Create high-converting offer blueprints"
+  default_prompt: "Use $offers to turn this business idea into a complete offer blueprint."
